@@ -37,7 +37,7 @@ jobs:
           node-version-file: '.nvmrc'
           cache: 'npm'
       - run: cp .env.ci .env
-      - uses: hoverkraft-tech/compose-action@d2bee4f07e8ca410d6b196d00f90c12e7d48c33a # v2.6.0
+      - uses: hoverkraft-tech/compose-action@2b5b9a275511b1f6f417d2095608d6290c10aec4 # v3.2.2
         with:
           compose-file: ./docker-compose.ci.yml
       - run: ./docker/wait-for-healthy-server-container.sh
